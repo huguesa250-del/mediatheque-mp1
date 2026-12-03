@@ -1,0 +1,115 @@
+/* Feuille de style de la Médiathèque IPNET */
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f2f4f8;
+    color: #222;
+    line-height: 1.5;
+}
+
+/* En-tête et navigation */
+.entete {
+    background: #1f3a6e;
+    color: #fff;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.entete h1 { margin: 0; font-size: 22px; }
+.entete nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 18px;
+    padding-bottom: 3px;
+}
+.entete nav a:hover,
+.entete nav a.actif { border-bottom: 2px solid #fff; }
+
+/* Contenu */
+.contenu {
+    max-width: 960px;
+    margin: 25px auto;
+    padding: 25px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .12);
+}
+h2 { color: #1f3a6e; margin-top: 0; }
+
+.stats { background: #eef1f7; padding: 10px 14px; border-radius: 4px; }
+
+/* Boutons et liens */
+.bouton {
+    display: inline-block;
+    padding: 8px 16px;
+    background: #1f3a6e;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+}
+.bouton:hover { background: #2d52a0; }
+
+/* Filtres */
+.filtres { margin: 15px 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.filtres a {
+    padding: 6px 14px;
+    border: 1px solid #1f3a6e;
+    border-radius: 20px;
+    color: #1f3a6e;
+    text-decoration: none;
+    font-size: 14px;
+}
+.filtres a:hover,
+.filtres a.actif { background: #1f3a6e; color: #fff; }
+
+/* Grille de cartes */
+.grille {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 18px;
+    margin-top: 15px;
+}
+.carte {
+    border: 1px solid #d5dae5;
+    border-radius: 6px;
+    padding: 15px;
+    background: #fafbfd;
+}
+.carte h3 { margin: 0 0 4px; font-size: 17px; color: #1f3a6e; }
+.auteur { margin: 0 0 8px; font-style: italic; color: #555; }
+.infos { padding-left: 18px; margin: 8px 0; font-size: 14px; }
+
+/* Badges de disponibilité */
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+.badge.dispo { background: #e8f5e9; color: #1b5e20; }
+.badge.indispo { background: #fdecea; color: #b71c1c; }
+
+/* Message d'erreur */
+.erreur {
+    background: #fdecea;
+    color: #b71c1c;
+    padding: 12px 14px;
+    border-radius: 4px;
+}
+
+/* Tableau de la page détail */
+.tableau { border-collapse: collapse; width: 100%; max-width: 520px; margin-bottom: 20px; }
+.tableau th,
+.tableau td { border: 1px solid #ccd2e0; padding: 8px 12px; text-align: left; }
+.tableau th { background: #eef1f7; width: 40%; }
+
+/* Pied de page */
+.pied { text-align: center; color: #666; font-size: 13px; padding: 15px; }
